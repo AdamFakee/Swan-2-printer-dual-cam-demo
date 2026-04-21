@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["IminUsbCameraModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.iminusbcamera.IminUsbCameraModule"]
+  }
+}

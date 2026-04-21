@@ -1,0 +1,24 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:1:1-7:12
+INJECTED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:1:1-7:12
+	package
+		INJECTED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:1:11-69
+uses-feature#android.hardware.usb.host
+ADDED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:3:3-85
+	android:required
+		ADDED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:3:58-82
+	android:name
+		ADDED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:3:17-57
+application
+ADDED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:5:3-6:17
+uses-sdk
+INJECTED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml
+INJECTED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml

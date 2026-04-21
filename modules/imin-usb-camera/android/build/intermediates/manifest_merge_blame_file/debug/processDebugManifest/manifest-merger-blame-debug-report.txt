@@ -1,0 +1,18 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="expo.modules.iminusbcamera" >
+4
+5    <uses-sdk android:minSdkVersion="24" />
+6    <!-- Khai báo tính năng USB Host để app có thể giao tiếp với USB devices -->
+7    <uses-feature
+7-->D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:3:3-85
+8        android:name="android.hardware.usb.host"
+8-->D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:3:17-57
+9        android:required="false" />
+9-->D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:3:58-82
+10
+11    <application>
+11-->D:\EXPO-BASE\modules\imin-usb-camera\android\src\main\AndroidManifest.xml:5:3-6:17
+12    </application>
+13
+14</manifest>
